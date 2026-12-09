@@ -16,4 +16,8 @@ public class Tarea {
     public void marcarCompletada() {
         this.completada = true;
     }
+    
+    public void mostrar() {
+        System.out.println("mE LAMO AISHQpdfiux");
+    }
 }
