@@ -10,8 +10,7 @@ public class Tarea {
     }
 
     public void mostrarInfo() {
-    	String estado = completada ? "Estado: completada" : "Estado: por hacer";
-        System.out.println("Tarea: " + titulo + estado);
+        System.out.println("Tarea: " + titulo );
     }
     
     public void marcarCompletada() {
