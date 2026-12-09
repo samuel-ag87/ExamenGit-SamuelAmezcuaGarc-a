@@ -12,4 +12,8 @@ public class Tarea {
     public void mostrarInfo() {
         System.out.println("Tarea: " + titulo);
     }
+    
+    public void marcarCompletada() {
+        this.completada = true;
+    }
 }
